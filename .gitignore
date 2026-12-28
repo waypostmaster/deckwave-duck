@@ -1,0 +1,5 @@
+/Deckwave-Duck.html
+/my-run*.json
+*.blend[0-9]
+__pycache__/
+.DS_Store
